@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=DevLite Player
+Comment=Reprodutor multimídia local
+Exec=/usr/bin/devlite-player %U
+Icon=devlite-player
+Terminal=false
+Type=Application
+Categories=AudioVideo;Player;GTK;
+MimeType=audio/mpeg;audio/flac;audio/wav;audio/ogg;audio/mp4;video/mp4;video/x-matroska;video/webm;video/quicktime;

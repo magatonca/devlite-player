@@ -1,0 +1,9 @@
+Package: devlite-player
+Version: 1.0.0
+Section: sound
+Priority: optional
+Architecture: amd64
+Maintainer: DevLite <devlite@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, ffmpeg
+Description: DevLite Player local multimedia player
+ Lightweight GTK/GStreamer player with local library and online radio support.

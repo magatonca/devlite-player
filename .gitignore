@@ -1,0 +1,14 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+*.deb
+*.sqlite3
+*.db
+*.log
+packaging/debian/root/
+*.deb.asc
+SHA256SUMS.sig
